@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>권지현 · 자기소개</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #eef0e6;
+    --surface: #f8f9f3;
+    --ink: #2f3a2a;
+    --green-deep: #48553f;
+    --green-mid: #7c8a6c;
+    --green-accent: #8fa377;
+    --green-pale: #d9dfc9;
+    --tape: #c7d1af;
+    --tape-2: #b9c6a4;
+    --shadow: rgba(47, 58, 42, 0.12);
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+
+  html{ scroll-behavior: smooth; }
+
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Noto Sans KR", sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body::before{
+    content:"";
+    position: fixed;
+    inset:0;
+    pointer-events:none;
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(72,85,63,0.06) 1px, transparent 0);
+    background-size: 22px 22px;
+    z-index: 0;
+  }
+
+  a{ color: inherit; }
+  a:focus-visible, button:focus-visible{
+    outline: 2px solid var(--green-deep);
+    outline-offset: 3px;
+  }
+
+  .wrap{
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    padding: 96px 0 72px;
+    text-align: left;
+  }
+
+  .eyebrow{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    color: var(--green-mid);
+    margin-bottom: 22px;
+  }
+  .eyebrow::before{
+    content:"";
+    width: 20px;
+    height: 1px;
+    background: var(--green-mid);
+  }
+
+  .hero h1{
+    font-family: "Gowun Batang", serif;
+    font-weight: 700;
+    font-size: clamp(44px, 8vw, 68px);
+    color: var(--green-deep);
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+  }
+
+  .hero p.sub{
+    margin-top: 20px;
+    max-width: 46ch;
+    font-size: 17px;
+    color: var(--green-mid);
+    font-weight: 400;
+  }
+
+  .hero-shelf{
+    margin-top: 44px;
+    display: flex;
+    gap: 8px;
+    align-items: flex-end;
+  }
+  .shelf-block{
+    height: 34px;
+    border-radius: 6px;
+    background: var(--green-pale);
+    flex: 1 1 auto;
+    position: relative;
+    animation: settle 0.7s ease both;
+  }
+  .shelf-block:nth-child(1){ background:#c3cdae; height:44px; }
+  .shelf-block:nth-child(2){ background:#a9b891; height:30px; }
+  .shelf-block:nth-child(3){ background:#8fa377; height:52px; }
+  .shelf-block:nth-child(4){ background:#c3cdae; height:26px; }
+  .shelf-block:nth-child(5){ background:#7c8a6c; height:40px; }
+  .shelf-block:nth-child(6){ background:#a9b891; height:20px; }
+
+  @keyframes settle{
+    from{ transform: translateY(10px); opacity:0; }
+    to{ transform: translateY(0); opacity:1; }
+  }
+
+  /* ---------- Section base ---------- */
+  section{ padding: 44px 0; }
+  .section-title{
+    font-family: "Gowun Batang", serif;
+    font-size: 15px;
+    color: var(--green-mid);
+    letter-spacing: 0.18em;
+    margin-bottom: 28px;
+    display:flex;
+    align-items:center;
+    gap: 10px;
+  }
+  .section-title::after{
+    content:"";
+    flex:1;
+    height: 1px;
+    background: var(--green-pale);
+  }
+
+  /* ---------- Label cards (signature element) ---------- */
+  .label-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 22px 20px;
+  }
+
+  .label-card{
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--green-pale);
+    border-radius: 10px;
+    padding: 26px 20px 22px;
+    box-shadow: 0 6px 16px var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .label-card:hover{
+    transform: translateY(-4px) rotate(-0.4deg);
+    box-shadow: 0 12px 24px var(--shadow);
+  }
+
+  .tape{
+    position: absolute;
+    top: -12px;
+    left: 18px;
+    width: 58px;
+    height: 22px;
+    background: var(--tape);
+    opacity: 0.9;
+    transform: rotate(-4deg);
+    box-shadow: 0 2px 4px var(--shadow);
+  }
+  .label-card:nth-child(2n) .tape{ transform: rotate(3deg); background: var(--tape-2); left: 14px; }
+  .label-card:nth-child(3n) .tape{ transform: rotate(-2deg); left: 22px; }
+
+  .label-index{
+    font-family: "Gowun Batang", serif;
+    font-size: 12px;
+    color: var(--green-mid);
+    letter-spacing: 0.08em;
+    margin-bottom: 8px;
+  }
+
+  .label-card h3{
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--green-deep);
+  }
+
+  /* ---------- Specialty spotlight ---------- */
+  .spotlight{
+    background: var(--green-deep);
+    color: var(--bg);
+    border-radius: 14px;
+    padding: 40px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .spotlight::after{
+    content:"";
+    position:absolute;
+    right: -30px;
+    bottom: -30px;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+  .spotlight .section-title{ color: var(--green-pale); }
+  .spotlight .section-title::after{ background: rgba(255,255,255,0.18); }
+  .spotlight h3{
+    font-family: "Gowun Batang", serif;
+    font-size: clamp(22px, 4vw, 28px);
+    font-weight: 700;
+    line-height: 1.5;
+    max-width: 34ch;
+    position: relative;
+    z-index: 1;
+  }
+  .spotlight p{
+    margin-top: 14px;
+    color: var(--green-pale);
+    font-size: 15px;
+    max-width: 38ch;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ---------- Contact ---------- */
+  .contact{
+    text-align: center;
+    padding: 72px 0 96px;
+  }
+  .contact p.lead{
+    color: var(--green-mid);
+    font-size: 15px;
+    margin-bottom: 22px;
+  }
+  .mail-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--green-deep);
+    color: var(--bg);
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .mail-btn:hover{
+    background: var(--green-accent);
+    transform: translateY(-2px);
+  }
+  .mail-btn svg{ width: 17px; height: 17px; }
+
+  footer{
+    text-align:center;
+    font-size: 12px;
+    color: var(--green-mid);
+    padding-bottom: 40px;
+    letter-spacing: 0.06em;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation: none !important; transition: none !important; }
+  }
+
+  @media (max-width: 480px){
+    .hero{ padding: 64px 0 48px; }
+    .spotlight{ padding: 30px 22px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="wrap">
+
+    <section class="hero">
+      <div class="eyebrow">SELF INTRODUCTION</div>
+      <h1>권지현</h1>
+      <p class="sub">비우고, 정돈하고, 다시 채우는 사람입니다.<br>필요 없는 것을 덜어내고 나면, 남는 자리가 더 선명해진다고 믿어요.</p>
+      <div class="hero-shelf" aria-hidden="true">
+        <div class="shelf-block"></div>
+        <div class="shelf-block"></div>
+        <div class="shelf-block"></div>
+        <div class="shelf-block"></div>
+        <div class="shelf-block"></div>
+        <div class="shelf-block"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">HOBBY</div>
+      <div class="label-grid">
+        <div class="label-card">
+          <div class="tape" aria-hidden="true"></div>
+          <div class="label-index">01</div>
+          <h3>집안 청소</h3>
+        </div>
+        <div class="label-card">
+          <div class="tape" aria-hidden="true"></div>
+          <div class="label-index">02</div>
+          <h3>가구 위치 바꾸기</h3>
+        </div>
+        <div class="label-card">
+          <div class="tape" aria-hidden="true"></div>
+          <div class="label-index">03</div>
+          <h3>가끔 수영</h3>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="spotlight">
+        <div class="section-title">SPECIALTY</div>
+        <h3>필요 없는 물건 정리하기</h3>
+        <p>무엇을 남기고 무엇을 보낼지 결정하는 데 익숙합니다.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <p class="lead">편하게 메일 주세요</p>
+      <a class="mail-btn" href="mailto:jh02260221jh@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg>
+        메일 보내기
+      </a>
+    </section>
+
+    <footer>KWON JIHYEON</footer>
+
+  </div>
+
+</body>
+</html>
